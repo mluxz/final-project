@@ -10,3 +10,9 @@ This project is used to practice Git and GitHub collaboration workflows.
 ##upcoming features 
 -CI check
 -examples
+
+
+
+##initial guides
+1.clone the repository and open the project
+2.follow the given instruction and follow the contribution guide 
